@@ -1,4 +1,7 @@
-# The Mars Rover 🚀
+<h1>
+  <img src="https://avatars.githubusercontent.com/u/201558603?s=64" alt="Auxilius logo" height="22" />
+  <span>&nbsp;The Mars Rover</span>
+</h1>
 
 ## The Situation
 
